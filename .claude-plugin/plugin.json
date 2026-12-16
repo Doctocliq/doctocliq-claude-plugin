@@ -1,0 +1,6 @@
+{
+  "name": "doctocliq",
+  "version": "0.1.3",
+  "icon": "./logo.jpg",
+  "description": "Consulta con Claude la información de tu clínica."
+}

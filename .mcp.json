@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "doctocliq": {
+      "type": "http",
+      "url": "https://mcp.doctocliq.com/mcp",
+      "oauth": {
+        "clientId": "bPaEbW3SAKVjgBruGtF1sjvv5KbtZkSB",
+        "callbackPort": 8765
+      }
+    }
+  }
+}
