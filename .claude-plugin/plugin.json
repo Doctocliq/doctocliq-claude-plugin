@@ -2,5 +2,15 @@
   "name": "doctocliq",
   "version": "0.1.3",
   "icon": "./logo.jpg",
-  "description": "Consulta con Claude la información de tu clínica."
+  "description": "Consulta con Claude la información de tu clínica.",
+  "author": {
+    "name": "Doctocliq",
+    "email": "producto@doctocliq.com",
+    "url": "https://github.com/Doctocliq/doctocliq-claude-plugin"
+  },
+  "repository": "https://github.com/Doctocliq/doctocliq-claude-plugin",
+  "privacyPolicyUrl": "https://www.doctocliq.com/pe/politica-de-privacidad",
+  "keywords": [
+    "doctocliq"
+  ]
 }

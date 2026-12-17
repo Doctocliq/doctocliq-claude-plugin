@@ -15,11 +15,19 @@ Ejemplos de preguntas:
 
 ## Instalación
 
-Instala el plugin desde el directorio de plugins de Claude. Al usarlo por primera vez, Claude te pedirá iniciar sesión con tu cuenta de Doctocliq (OAuth) para autorizar el acceso a tu clínica.
+Instala el plugin con:
+
+```bash
+/plugin install doctocliq --marketplace Doctocliq/doctocliq-claude-plugin
+```
+
+Al usarlo por primera vez, Claude te pedirá iniciar sesión con tu cuenta de Doctocliq (OAuth) para autorizar el acceso a tu clínica.
 
 ## Privacidad
 
 El plugin solo lee datos de tu propia clínica tras tu autorización. No existe ninguna herramienta que entregue datos de pacientes (nombres, documentos, teléfonos, historias clínicas o citas).
+
+Consulta nuestra [política de privacidad](https://www.doctocliq.com/pe/politica-de-privacidad).
 
 ## Soporte
 
