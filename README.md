@@ -18,7 +18,8 @@ Ejemplos de preguntas:
 Instala el plugin con:
 
 ```bash
-/plugin install doctocliq --marketplace Doctocliq/doctocliq-claude-plugin
+/plugin marketplace add Doctocliq/doctocliq-claude-plugin
+/plugin install doctocliq@doctocliq
 ```
 
 Cuando el plugin esté disponible en el directorio de plugins de Claude, también podrás instalarlo desde allí.
