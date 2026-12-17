@@ -21,6 +21,8 @@ Instala el plugin con:
 /plugin install doctocliq --marketplace Doctocliq/doctocliq-claude-plugin
 ```
 
+Cuando el plugin esté disponible en el directorio de plugins de Claude, también podrás instalarlo desde allí.
+
 Al usarlo por primera vez, Claude te pedirá iniciar sesión con tu cuenta de Doctocliq (OAuth) para autorizar el acceso a tu clínica.
 
 ## Privacidad

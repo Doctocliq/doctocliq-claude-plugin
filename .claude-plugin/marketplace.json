@@ -1,0 +1,15 @@
+{
+  "name": "doctocliq",
+  "description": "Plugins de Doctocliq para consultar la información de tu clínica desde Claude.",
+  "owner": {
+    "name": "Doctocliq",
+    "email": "producto@doctocliq.com"
+  },
+  "plugins": [
+    {
+      "name": "doctocliq",
+      "source": "./",
+      "description": "Consulta con Claude la información de tu clínica."
+    }
+  ]
+}
