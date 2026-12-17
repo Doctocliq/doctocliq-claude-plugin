@@ -34,7 +34,7 @@ Consulta nuestra [política de privacidad](https://www.doctocliq.com/pe/politica
 
 ## Soporte
 
-Escríbenos desde [doctocliq.com](https://doctocliq.com).
+Escríbenos a [soporte@doctocliq.com](mailto:soporte@doctocliq.com) o visita [doctocliq.com](https://doctocliq.com).
 
 ## Licencia
 
